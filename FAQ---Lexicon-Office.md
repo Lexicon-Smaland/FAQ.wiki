@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+
 
 - [Where is the Lexicon Office located?](#where-is-the-lexicon-office-located)
 - [When is the Lexicon office open?](#when-is-the-lexicon-office-open)
