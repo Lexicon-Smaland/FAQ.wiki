@@ -13,7 +13,7 @@
  > :heavy_exclamation_mark: Lexicon exists in multiple location.  
  > We are only associated with the offices in Växjö & Jönköping.
 
-### Offices
+Offices
 
 **Växjö**  
 (Secound floor Lexicon)  
