@@ -43,7 +43,7 @@ Monday - Friday, 08:00 - 17:00
 ---
 ## How can I get in contact with Lexicon?
 
-### Office Number
+**Office Number**
 
 Lexicon Växjö  
 0470-77 77 25
@@ -51,8 +51,7 @@ Lexicon Växjö
 Lexicon Jönköping  
 036-30 56 30
 
-
-### Kent Gudmundsen
+**Kent Gudmundsen**
 
 Owner of Lexicon Småland
 
@@ -61,25 +60,25 @@ Owner of Lexicon Småland
 - Mobile: [070-376 65 54](tel:0703766554)
 
 
-### Ulf Bengtsson
+**Ulf Bengtsson**
 
 Educator in: .Net, Java
 
 - Email: ulf.bengtsson@lexicon.se
 
-### Erik Svensson
+**Erik Svensson**
 
 Educator in: Java
 
 - Email: erik.svensson@lexicon.se
 
-### Simon Elbrink
+**Simon Elbrink**
 
 Educator in: Java
 
 - Email: simon.elbrink@lexicon.se
 
-### Mehrdad Javan
+**Mehrdad Javan**
 
 Educator in: Java
 
